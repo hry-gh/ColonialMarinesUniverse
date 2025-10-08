@@ -10,9 +10,9 @@ namespace Content.Server.Database.Migrations.Sqlite
         /// <inheritdoc />
         protected override void Up(MigrationBuilder migrationBuilder)
         {
-            migrationBuilder.DropColumn(
-                name: "rank_preference",
-                table: "profile");
+//            migrationBuilder.DropColumn(
+//                name: "rank_preference",
+//                table: "profile");
 
             migrationBuilder.CreateTable(
                 name: "rank",
